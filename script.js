@@ -112,3 +112,4 @@ function resetScale() {
     const treeContainer = document.querySelector('.tree-container');
     treeContainer.style.transform = 'scale(1)';
 }
+
